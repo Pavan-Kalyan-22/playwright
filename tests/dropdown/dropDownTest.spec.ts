@@ -10,5 +10,13 @@ test('dropdown', async ({ page }) => {
 
     await dropdown.selectOption1();
 
+    await dropdown.goBackToPreviousPage();
+
+    await dropdown.clickcustomdropDownMenu();
+
+    await dropdown.clickcustomdropDown();
+
+    await dropdown.clickCustomOption();
+
 })
 
